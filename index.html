@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BISA M3 AS3M - AI Search Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-section">
+                <h1 class="logo">BISA M3 AS3M</h1>
+                <p class="tagline">Your AI-Powered Search Assistant</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Search Section -->
+            <section class="search-section fixed-bottom">
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-input" 
+                        placeholder="Search for anything, ask me anything..."
+                        autocomplete="off"
+                    >
+                    <button id="searchBtn" class="search-btn">
+                        <span>🔍 Search</span>
+                    </button>
+                </div>
+                <!-- Recent searches (click to repeat) -->
+                <div id="searchHistory" class="search-history" aria-label="Recent searches"></div>
+                <div class="suggestions">
+                    <p class="suggestions-label">Try asking about:</p>
+                    <div class="suggestion-chips">
+                        <button class="chip" onclick="setSuggestion('water')">Water</button>
+                        <button class="chip" onclick="setSuggestion('stonebwoy')">Music</button>
+                        <button class="chip" onclick="setSuggestion('planet')">Planets</button>
+                        <button class="chip" onclick="setSuggestion('brain')">Brain</button>
+                        <button class="chip" onclick="setSuggestion('ocean')">Ocean</button>
+                        <button class="chip" onclick="setSuggestion('technology')">Technology</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chat/Results Section -->
+            <section class="chat-section">
+                <div class="messages-container" id="messagesContainer">
+                    <div class="welcome-message">
+                        <h2>Welcome to BISA M3 AS3M</h2>
+                        <p>I'm an advanced AI assistant ready to help you search for and understand information on any topic. Ask me anything and I'll provide you with detailed, accurate responses.</p>
+                        <div class="features">
+                            <div class="feature">
+                                <span class="feature-icon">⚡</span>
+                                <h3>Fast Responses</h3>
+                                <p>Get instant answers</p>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">🧠</span>
+                                <h3>Smart AI</h3>
+                                <p>Advanced processing</p>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">🔍</span>
+                                <h3>Deep Search</h3>
+                                <p>Comprehensive results</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 BISA M3 AS3M - AI Search Assistant. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- Lightbox for image preview -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" id="lightboxClose">&times;</span>
+            <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">◀</button>
+            <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">▶</button>
+            <img id="lightboxImage" src="" alt="Preview">
+            <div class="image-info" id="lightboxInfo"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
